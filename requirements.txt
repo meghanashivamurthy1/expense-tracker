@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+pillow
+pytesseract
+opencv-python
+sqlalchemy
+scikit-learn
+python-dateutil
+dateparser
+plotly
